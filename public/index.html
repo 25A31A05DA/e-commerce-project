@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>🛍 Nova Store</h1>
+
+    <div class="auth-buttons">
+      <a href="#signup-section">Sign Up</a>
+      <a href="#login-section">Login</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Discover Amazing Products</h2>
+    <p>Simple, Fast, and Modern Shopping Experience</p>
+  </section>
+
+  <section class="products-section">
+    <h2>Featured Products</h2>
+    <div id="productsContainer"></div>
+  </section>
+
+  <section id="signup-section" class="auth-section">
+
+    <div class="form-card">
+
+      <h2>Create Account</h2>
+
+      <form id="signupForm">
+
+        <input
+          type="text"
+          id="name"
+          placeholder="Full Name"
+          required
+        >
+
+        <input
+          type="email"
+          id="email"
+          placeholder="Email"
+          required
+        >
+
+        <input
+          type="password"
+          id="password"
+          placeholder="Password"
+          required
+        >
+
+        <button type="submit">
+          Sign Up
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <section id="login-section" class="auth-section">
+
+    <div class="form-card">
+
+      <h2>Welcome Back</h2>
+
+      <form id="loginForm">
+
+        <input
+          type="email"
+          id="loginEmail"
+          placeholder="Email"
+          required
+        >
+
+        <input
+          type="password"
+          id="loginPassword"
+          placeholder="Password"
+          required
+        >
+
+        <button type="submit">
+          Login
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
